@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="images/dloopy-still.webp">
-  <img src="images/dloopy.webp" width="100%" alt="dloopy, in letters of light behind ribbed glass. A clear spot moves across, and the letters come into focus one after another.">
+  <img src="images/dloopy.webp" width="100%" alt="The word dloopy in pale violet on deep blue. The letters slowly go from thin to bold and back, one after another.">
 </picture>
 </p>
 
