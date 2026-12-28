@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="images/dloopy-still.webp">
-  <img src="images/dloopy.webp" width="100%" alt="The word dloopy in pale violet on deep blue. A wave runs through the letters: each one goes from thin to bold and from narrow to wide, one after another.">
+  <img src="images/dloopy.webp" width="100%" alt="The word dloopy in light green on dark green, from edge to edge. The letters take turns getting wide, and the others get narrow to make room.">
 </picture>
 </p>
 
