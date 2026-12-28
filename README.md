@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I design products and build them. Product design engineer in Barcelona. Eighteen years of making complicated things look simple, which is not simple.
+I design products and build them. Product design engineer in Barcelona. Eighteen years of making complicated things look simple.
 
 ### Things I made because nobody asked
 
