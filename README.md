@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="images/dloopy-still.webp">
-  <img src="images/dloopy.webp" width="100%" alt="The word dloopy in light green on dark green, from edge to edge. The letters take turns getting wide, and the others get narrow to make room.">
+  <img src="images/dloopy.webp" width="100%" alt="The word dloopy in big white capitals on black. A sheet of glass swings across, splits the letters into colours at the edges, and they come together again.">
 </picture>
 </p>
 
